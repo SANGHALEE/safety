@@ -59,3 +59,4 @@
 .law-note>strong{display:block;margin-bottom:4px}
 .exam-wrap .katex{font-size:1.04em;display:inline-block;margin:4px 0;line-height:1.25}
 .text-row input{flex:1;max-width:260px;background:#f5f8ef;border:1px solid var(--border);border-radius:6px;padding:9px 10px;color:var(--ink);font-size:16px}
+a.btn{text-decoration:none}
