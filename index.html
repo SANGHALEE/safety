@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>다시, 안전 — Sam의 산업안전 학습실</title>
+<meta name="description" content="개념을 읽고 그 개념이 나온 기출로 확인하는 산업안전기사 필기 학습실.">
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="katex/katex.min.css">
+<script defer src="katex/katex.min.js"></script>
+<script defer src="katex/contrib/auto-render.min.js"></script>
+</head>
+<body>
+<div id="app"><div style="padding:60px;text-align:center">학습 기록을 불러오는 중이에요…</div></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="importFile" accept="application/json" hidden>
+<!-- 순서 중요: 개념·핵심 카드·연습문제(content.js) → 기출(exam-data.js: PDF 회차, exam-text.js: 텍스트 회차) → 앱(app.js) -->
+<script src="content.js"></script>
+<script src="exam-data.js"></script>
+<script src="exam-text.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
